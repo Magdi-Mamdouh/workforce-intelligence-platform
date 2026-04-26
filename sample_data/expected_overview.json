@@ -1,0 +1,13 @@
+{
+  "metrics": {
+    "forecast_total": 147900,
+    "human_demand": 103565,
+    "required_hc": 113.6,
+    "current_hc": 104.0,
+    "net_over_under_hc": -9.6,
+    "average_ai_rate": 0.306,
+    "high_risk_rows": 0,
+    "open_quality_issues": 3
+  },
+  "data_mode": "synthetic"
+}

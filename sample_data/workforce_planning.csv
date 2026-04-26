@@ -1,0 +1,6 @@
+month,team,segment,business_unit,brand,region,coe,forecast_total,human_demand,required_hc,current_hc,over_under_hc,current_ai_rate,target_ai_rate,mapping_confidence
+2026-01,Consumer Care,Home Care,Consumer Support,Northstar Home,North America,internal,42600,29820,35.4,32.0,-3.4,0.30,0.38,0.92
+2026-01,Digital Support,Home Care,Consumer Support,Bright Kitchen,Europe,partner,28600,18876,18.7,20.0,1.3,0.34,0.40,0.88
+2026-02,Specialist Support,Outdoor,Specialist Support,Atlas Outdoor,North America,specialist,35900,26925,29.8,24.0,-5.8,0.25,0.37,0.79
+2026-02,Digital Support,Everyday Goods,Digital Support,Urban Bottle,Asia Pacific,shared,18400,11592,12.6,13.0,0.4,0.37,0.42,0.94
+2026-03,Consumer Care,Home Care,Consumer Support,Northstar Home,Latin America,partner,22400,16352,17.1,15.0,-2.1,0.27,0.36,0.84

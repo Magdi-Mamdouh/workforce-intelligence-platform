@@ -1,0 +1,6 @@
+month,segment,business_unit,brand,region,forecast_total,ai_handled,human_demand,ai_rate
+2026-01,Home Care,Consumer Support,Northstar Home,North America,42600,12780,29820,0.30
+2026-01,Home Care,Consumer Support,Bright Kitchen,Europe,28600,9724,18876,0.34
+2026-02,Outdoor,Specialist Support,Atlas Outdoor,North America,35900,8975,26925,0.25
+2026-02,Everyday Goods,Digital Support,Urban Bottle,Asia Pacific,18400,6808,11592,0.37
+2026-03,Home Care,Consumer Support,Northstar Home,Latin America,22400,6048,16352,0.27

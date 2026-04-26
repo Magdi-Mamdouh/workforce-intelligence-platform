@@ -1,0 +1,6 @@
+month,team,region,coe,current_hc,required_hc,capacity_contacts,shrinkage_rate,utilization_rate
+2026-01,Consumer Care,North America,internal,32.0,35.4,27600,0.16,0.82
+2026-01,Digital Support,Europe,partner,20.0,18.7,20100,0.14,0.84
+2026-02,Specialist Support,North America,specialist,24.0,29.8,21400,0.18,0.80
+2026-02,Digital Support,Asia Pacific,shared,13.0,12.6,12200,0.15,0.83
+2026-03,Consumer Care,Latin America,partner,15.0,17.1,14500,0.17,0.81
